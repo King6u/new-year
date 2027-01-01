@@ -32,6 +32,7 @@ document.getElementById('open').addEventListener('click',e=>{
   music.play().catch(()=>{});
   document.getElementById('volume-box').hidden=false;
   document.getElementById('note').hidden=false;
+  document.getElementById('toast').hidden=false;
   e.target.setAttribute('aria-expanded','true');
   e.target.hidden=true;
   for(let i=0;i<5;i++)setTimeout(random,i*200);
