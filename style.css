@@ -1,0 +1,27 @@
+:root{--wall:#2b1a14;--cream:#fff3df;--cocoa:#4a2c20;--amber:#ffbf69;--berry:#a8432f}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:72px 20px 32px;background:radial-gradient(circle at 50% 45%,#7a4527,var(--wall) 75%);color:var(--cocoa);font:18px/1.6 Lora,Georgia,serif;text-align:center}
+#sky{position:fixed;inset:0;width:100%;height:100%}
+.lights{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-around;border-top:2px solid #1c100b;pointer-events:none}
+.lights i{width:12px;height:17px;margin-top:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 18px 6px #ffae4a88;animation:twinkle 2.4s ease-in-out infinite alternate}
+.lights i:nth-child(even){margin-top:20px;background:#ff8f6b;animation-delay:-1.2s}
+@keyframes twinkle{to{opacity:.45}}
+main{position:relative;width:100%;max-width:480px;padding:32px 24px;background:var(--cream);border-radius:20px;border:8px solid #8a5634;box-shadow:0 20px 60px #0008,0 0 90px #ffae4a44;pointer-events:none}
+p{margin:12px 0}
+h1{margin:0;font:700 clamp(48px,13vw,72px)/1.05 Caveat,cursive;color:var(--berry)}
+.year{font:700 clamp(64px,18vw,104px)/1.1 Caveat,cursive;color:#c9772c}
+button{pointer-events:auto;margin-top:16px;padding:12px 28px;border:0;border-radius:99px;background:var(--berry);color:var(--cream);font:700 24px Caveat,cursive;cursor:pointer}
+#note{margin-top:20px;padding-top:12px;border-top:2px dashed #c9772c88;font:500 25px/1.4 Caveat,cursive;animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+#volume-box{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:20px;pointer-events:auto}
+#volume-box[hidden]{display:none}
+#volume{width:180px;accent-color:var(--berry)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+figure{margin:16px auto;max-width:300px;padding:10px 10px 4px;background:#fff;box-shadow:0 8px 20px #0004;transform:rotate(-2deg)}
+figure img{display:block;width:100%;height:auto}
+figure.reply{max-width:240px;transform:rotate(3deg);animation:rise .8s 1s ease both}
+.float{position:fixed;width:clamp(70px,18vw,130px);height:auto;pointer-events:none;animation:float 7s ease-in-out infinite alternate}
+.f1{left:3%;top:14%}
+.f2{right:3%;top:42%;animation-delay:-3s}
+.f3{left:6%;bottom:4%;animation-delay:-5s}
+@keyframes float{to{transform:translate(14px,-40px) rotate(10deg)}}
